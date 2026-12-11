@@ -1,0 +1,2708 @@
+{
+ "meta": {
+  "riport": "Energofish szezonális numerikus adatréteg",
+  "sema_verzio": "1.0",
+  "inicializalas_honap": "2026-12",
+  "generalva_utc": "2026-12-11T08:58:03Z",
+  "reszek_sikeresek": {
+   "havi": true,
+   "vizhozam": true,
+   "heti": true
+  },
+  "pontok": [
+   {
+    "nev": "Győr",
+    "lat": 47.68,
+    "lon": 17.63,
+    "regio": "NYUGAT"
+   },
+   {
+    "nev": "Siófok (Balaton)",
+    "lat": 46.91,
+    "lon": 18.05,
+    "regio": "NYUGAT"
+   },
+   {
+    "nev": "Pécs",
+    "lat": 46.07,
+    "lon": 18.23,
+    "regio": "NYUGAT"
+   },
+   {
+    "nev": "Budapest",
+    "lat": 47.5,
+    "lon": 19.04,
+    "regio": "KOZEP_ESZAK"
+   },
+   {
+    "nev": "Miskolc",
+    "lat": 48.1,
+    "lon": 20.78,
+    "regio": "KOZEP_ESZAK"
+   },
+   {
+    "nev": "Szeged",
+    "lat": 46.25,
+    "lon": 20.15,
+    "regio": "ALFOLD"
+   },
+   {
+    "nev": "Debrecen",
+    "lat": 47.53,
+    "lon": 21.63,
+    "regio": "ALFOLD"
+   }
+  ],
+  "megjegyzes": "Az anomáliák a modellek saját hindcast-klímájához (C3S), a GloFAS 1991–2020 reanalízishez, illetve az ERA5 1991–2020 klímához (ENS) viszonyítanak. Az elotav_honap 0 = az indítás hónapja.",
+  "adatforrasok": [
+   {
+    "forras_id": "F-C3S",
+    "nev": "Copernicus C3S multi-modell szezonális előrejelzés",
+    "dataset": "seasonal-postprocessed-single-levels",
+    "rendszerek": [
+     "ecmwf:51",
+     "ukmo:610",
+     "meteo_france:9",
+     "dwd:22",
+     "cmcc:4",
+     "ncep:2",
+     "jma:4",
+     "eccc:5",
+     "bom:2"
+    ],
+    "inicializalas": "2026-12",
+    "licenc": "Copernicus licence (C3S)",
+    "attribucio": "Generated using Copernicus Climate Change Service information"
+   },
+   {
+    "forras_id": "F-GLOFAS",
+    "nev": "GloFAS szezonális vízhozam-előrejelzés (CEMS)",
+    "dataset": "cems-glofas-seasonal",
+    "parameterek": {
+     "variable": [
+      "average_river_discharge_in_the_last_24_hours"
+     ],
+     "system_version": [
+      "version_5_0"
+     ],
+     "timespan": [
+      "time_mean"
+     ]
+    },
+    "inicializalas": "2026-12",
+    "klima": "cems-glofas-historical version_4_0 1991–2020 (minden 3. nap, 3810 nap 1991–2020)",
+    "licenc": "CEMS-FLOODS datasets licence",
+    "attribucio": "Copernicus Emergency Management Service – GloFAS"
+   },
+   {
+    "forras_id": "F-ENS",
+    "nev": "ECMWF nyílt ENS (50 tag, 15 nap)",
+    "inicializalas": "2026-12-11 00 UTC",
+    "modszer": "Nyers ensemble a ERA5 1991–2020 napi klímához (00/12 UTC) mérve; modellhiba nincs korrigálva",
+    "licenc": "CC BY 4.0 (ECMWF open data); ERA5: Copernicus licence",
+    "attribucio": "ECMWF open data; Copernicus Climate Change Service (ERA5)"
+   }
+  ],
+  "hibak": []
+ },
+ "havi": [
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 0.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.52,
+   "p_atlag_alatt": 0.48,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 5,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 0.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.55,
+   "p_atlag_alatt": 0.45,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 7,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": -0.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.48,
+   "p_atlag_alatt": 0.52,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 5,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": -0.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.5,
+   "p_atlag_alatt": 0.5,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 5,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 2.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.8,
+   "p_atlag_alatt": 0.2,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 2.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.8,
+   "p_atlag_alatt": 0.2,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": 1.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.78,
+   "p_atlag_alatt": 0.22,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": 2.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.81,
+   "p_atlag_alatt": 0.19,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 1.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.71,
+   "p_atlag_alatt": 0.29,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 1.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.72,
+   "p_atlag_alatt": 0.28,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": 1.4,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.69,
+   "p_atlag_alatt": 0.31,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": 1.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.71,
+   "p_atlag_alatt": 0.29,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 1.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "p_atlag_alatt": 0.3,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 1.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.71,
+   "p_atlag_alatt": 0.29,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": 1.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "p_atlag_alatt": 0.3,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": 1.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.69,
+   "p_atlag_alatt": 0.31,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 0.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.65,
+   "p_atlag_alatt": 0.35,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.67,
+   "p_atlag_alatt": 0.33,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.64,
+   "p_atlag_alatt": 0.36,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.64,
+   "p_atlag_alatt": 0.36,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.67,
+   "p_atlag_alatt": 0.33,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 0.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.68,
+   "p_atlag_alatt": 0.32,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": 0.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.66,
+   "p_atlag_alatt": 0.34,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.65,
+   "p_atlag_alatt": 0.35,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": -4.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.38,
+   "p_atlag_alatt": 0.62,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 2,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": -6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.35,
+   "p_atlag_alatt": 0.65,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 2,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": -3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.39,
+   "p_atlag_alatt": 0.61,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 3,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2026-12",
+   "elotav_honap": 0,
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": -3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.41,
+   "p_atlag_alatt": 0.59,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 3,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.6,
+   "p_atlag_alatt": 0.4,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": 7.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.57,
+   "p_atlag_alatt": 0.43,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": 11.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.63,
+   "p_atlag_alatt": 0.37,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-01",
+   "elotav_honap": 1,
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": 11.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.62,
+   "p_atlag_alatt": 0.38,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.61,
+   "p_atlag_alatt": 0.39,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": 7.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.58,
+   "p_atlag_alatt": 0.42,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.61,
+   "p_atlag_alatt": 0.39,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-02",
+   "elotav_honap": 2,
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": 11.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.65,
+   "p_atlag_alatt": 0.35,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.59,
+   "p_atlag_alatt": 0.41,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.58,
+   "p_atlag_alatt": 0.42,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.59,
+   "p_atlag_alatt": 0.41,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 8,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-03",
+   "elotav_honap": 3,
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": 12.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.62,
+   "p_atlag_alatt": 0.38,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 9,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": 5.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.53,
+   "p_atlag_alatt": 0.47,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 6,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": 3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.51,
+   "p_atlag_alatt": 0.49,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 5,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": 6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.54,
+   "p_atlag_alatt": 0.46,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 7,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-04",
+   "elotav_honap": 4,
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": 6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.55,
+   "p_atlag_alatt": 0.45,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 5,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": 3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.49,
+   "p_atlag_alatt": 0.51,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 3,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": 2.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.47,
+   "p_atlag_alatt": 0.53,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 4,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": 3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.5,
+   "p_atlag_alatt": 0.5,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 3,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  },
+  {
+   "honap": "2027-05",
+   "elotav_honap": 5,
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": 3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.51,
+   "p_atlag_alatt": 0.49,
+   "rendszerek_szama": 9,
+   "rendszerek_atlag_felett": 4,
+   "tagok_szama": 673,
+   "forras_id": "F-C3S"
+  }
+ ],
+ "havi_rendszerenkent": [
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "bom",
+   "anomalia": 0.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.6,
+   "tagok": 121
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "cmcc",
+   "anomalia": -0.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.44,
+   "tagok": 50
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "dwd",
+   "anomalia": -0.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.46,
+   "tagok": 50
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "eccc",
+   "anomalia": -2.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.24,
+   "tagok": 20
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "ecmwf",
+   "anomalia": -0.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.41,
+   "tagok": 51
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "jma",
+   "anomalia": 0.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.54,
+   "tagok": 150
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "meteo_france",
+   "anomalia": 1.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.76,
+   "tagok": 51
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "ncep",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.6,
+   "tagok": 120
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "homerseklet",
+   "rendszer": "ukmo",
+   "anomalia": 0.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.6,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "bom",
+   "anomalia": 2.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.9,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "cmcc",
+   "anomalia": 1.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.81,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "dwd",
+   "anomalia": 3.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.9,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "eccc",
+   "anomalia": 1.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.66,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "ecmwf",
+   "anomalia": 2.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.77,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "jma",
+   "anomalia": 1.4,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.71,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "meteo_france",
+   "anomalia": 2.3,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.86,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "ncep",
+   "anomalia": 1.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.79,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "homerseklet",
+   "rendszer": "ukmo",
+   "anomalia": 1.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.77,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "bom",
+   "anomalia": 2.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.85,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "cmcc",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.63,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "dwd",
+   "anomalia": 1.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "eccc",
+   "anomalia": 0.4,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.54,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "ecmwf",
+   "anomalia": 1.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.75,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "jma",
+   "anomalia": 1.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.73,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "meteo_france",
+   "anomalia": 1.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.73,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "ncep",
+   "anomalia": 1.4,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.71,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "homerseklet",
+   "rendszer": "ukmo",
+   "anomalia": 1.6,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.74,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "bom",
+   "anomalia": 1.3,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.71,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "cmcc",
+   "anomalia": 1.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.68,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "dwd",
+   "anomalia": 1.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.73,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "eccc",
+   "anomalia": 1.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.69,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "ecmwf",
+   "anomalia": 0.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "jma",
+   "anomalia": 1.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.64,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "meteo_france",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.69,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "ncep",
+   "anomalia": 1.6,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.79,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "homerseklet",
+   "rendszer": "ukmo",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.68,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "bom",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "cmcc",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.76,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "dwd",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.69,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "eccc",
+   "anomalia": 1.6,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.64,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "ecmwf",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.65,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "jma",
+   "anomalia": 0.4,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.6,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "meteo_france",
+   "anomalia": 0.4,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.6,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "ncep",
+   "anomalia": 1.1,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.77,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "homerseklet",
+   "rendszer": "ukmo",
+   "anomalia": 0.3,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.49,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "bom",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "cmcc",
+   "anomalia": 1.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.85,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "dwd",
+   "anomalia": 0.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.64,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "eccc",
+   "anomalia": 0.3,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.51,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "ecmwf",
+   "anomalia": 0.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "jma",
+   "anomalia": 0.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.56,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "meteo_france",
+   "anomalia": 0.6,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.57,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "ncep",
+   "anomalia": 1.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.79,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "homerseklet",
+   "rendszer": "ukmo",
+   "anomalia": 0.9,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.7,
+   "tagok": 60
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "bom",
+   "anomalia": 2.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.45,
+   "tagok": 121
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "cmcc",
+   "anomalia": -11.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.23,
+   "tagok": 50
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "dwd",
+   "anomalia": -20.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.15,
+   "tagok": 50
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "eccc",
+   "anomalia": -15.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.29,
+   "tagok": 20
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "ecmwf",
+   "anomalia": -11.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.24,
+   "tagok": 51
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "jma",
+   "anomalia": 5.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.52,
+   "tagok": 150
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "meteo_france",
+   "anomalia": 6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.55,
+   "tagok": 51
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "ncep",
+   "anomalia": 3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.49,
+   "tagok": 120
+  },
+  {
+   "honap": "2026-12",
+   "valtozo": "csapadek",
+   "rendszer": "ukmo",
+   "anomalia": 3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.47,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "bom",
+   "anomalia": 12.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.64,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "cmcc",
+   "anomalia": 12.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.67,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "dwd",
+   "anomalia": 1.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.49,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "eccc",
+   "anomalia": 8.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.56,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "ecmwf",
+   "anomalia": 12.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.69,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "jma",
+   "anomalia": 7.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.56,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "meteo_france",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.57,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "ncep",
+   "anomalia": 13.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.59,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-01",
+   "valtozo": "csapadek",
+   "rendszer": "ukmo",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.62,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "bom",
+   "anomalia": 13.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.67,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "cmcc",
+   "anomalia": 8.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.57,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "dwd",
+   "anomalia": 6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.58,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "eccc",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.64,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "ecmwf",
+   "anomalia": 11.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.71,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "jma",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.6,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "meteo_france",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.56,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "ncep",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.55,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-02",
+   "valtozo": "csapadek",
+   "rendszer": "ukmo",
+   "anomalia": 6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.58,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "bom",
+   "anomalia": 12.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.65,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "cmcc",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.61,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "dwd",
+   "anomalia": 7.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.58,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "eccc",
+   "anomalia": 20.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.72,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "ecmwf",
+   "anomalia": 6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.55,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "jma",
+   "anomalia": 14.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.66,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "meteo_france",
+   "anomalia": 4.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.47,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "ncep",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.56,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-03",
+   "valtozo": "csapadek",
+   "rendszer": "ukmo",
+   "anomalia": 7.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.54,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "bom",
+   "anomalia": 7.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.57,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "cmcc",
+   "anomalia": 13.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.67,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "dwd",
+   "anomalia": 7.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.58,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "eccc",
+   "anomalia": -6.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.36,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "ecmwf",
+   "anomalia": -3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.42,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "jma",
+   "anomalia": 9.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.56,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "meteo_france",
+   "anomalia": 5.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.52,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "ncep",
+   "anomalia": 3.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.47,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-04",
+   "valtozo": "csapadek",
+   "rendszer": "ukmo",
+   "anomalia": 8.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.61,
+   "tagok": 60
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "bom",
+   "anomalia": 1.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.48,
+   "tagok": 121
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "cmcc",
+   "anomalia": 8.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.56,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "dwd",
+   "anomalia": 5.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.52,
+   "tagok": 50
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "eccc",
+   "anomalia": 10.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.59,
+   "tagok": 20
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "ecmwf",
+   "anomalia": -5.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.41,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "jma",
+   "anomalia": 2.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.48,
+   "tagok": 150
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "meteo_france",
+   "anomalia": 5.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.5,
+   "tagok": 51
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "ncep",
+   "anomalia": -2.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.43,
+   "tagok": 120
+  },
+  {
+   "honap": "2027-05",
+   "valtozo": "csapadek",
+   "rendszer": "ukmo",
+   "anomalia": -2.0,
+   "egyseg": "mm/hónap",
+   "p_atlag_felett": 0.42,
+   "tagok": 60
+  }
+ ],
+ "heti": [
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 0.8,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.71,
+   "p_atlag_alatt": 0.29,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 1.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.86,
+   "p_atlag_alatt": 0.14,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": 0.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.66,
+   "p_atlag_alatt": 0.34,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": 0.2,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.54,
+   "p_atlag_alatt": 0.46,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": -1.1,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.33,
+   "p_atlag_alatt": 0.67,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": -1.2,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.41,
+   "p_atlag_alatt": 0.59,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": -1.2,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.25,
+   "p_atlag_alatt": 0.75,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 1,
+   "het_kezdete": "2026-12-11",
+   "het_vege": "2026-12-17",
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": -1.0,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.31,
+   "p_atlag_alatt": 0.69,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "Magyarország",
+   "valtozo": "homerseklet",
+   "anomalia": 3.5,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.99,
+   "p_atlag_alatt": 0.01,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "NYUGAT",
+   "valtozo": "homerseklet",
+   "anomalia": 3.7,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.99,
+   "p_atlag_alatt": 0.01,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "homerseklet",
+   "anomalia": 3.0,
+   "egyseg": "°C",
+   "p_atlag_felett": 0.99,
+   "p_atlag_alatt": 0.01,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "ALFOLD",
+   "valtozo": "homerseklet",
+   "anomalia": 3.6,
+   "egyseg": "°C",
+   "p_atlag_felett": 1.0,
+   "p_atlag_alatt": 0.0,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "Magyarország",
+   "valtozo": "csapadek",
+   "anomalia": 8.4,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.69,
+   "p_atlag_alatt": 0.31,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "NYUGAT",
+   "valtozo": "csapadek",
+   "anomalia": 8.5,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.71,
+   "p_atlag_alatt": 0.29,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "KOZEP_ESZAK",
+   "valtozo": "csapadek",
+   "anomalia": 10.9,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.74,
+   "p_atlag_alatt": 0.26,
+   "forras_id": "F-ENS"
+  },
+  {
+   "het": 2,
+   "het_kezdete": "2026-12-18",
+   "het_vege": "2026-12-24",
+   "terulet": "ALFOLD",
+   "valtozo": "csapadek",
+   "anomalia": 5.9,
+   "egyseg": "mm/hét",
+   "p_atlag_felett": 0.62,
+   "p_atlag_alatt": 0.38,
+   "forras_id": "F-ENS"
+  }
+ ],
+ "vizhozam": [
+  {
+   "folyo": "Duna",
+   "szelveny": "Budapest",
+   "honap": "2026-12",
+   "median": 928.0,
+   "p25": 802.0,
+   "p75": 1050.0,
+   "klima_atlag": 1809.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -48.7,
+   "p_klima_alatt": 1.0,
+   "elso_nap_median": 977.0,
+   "cella": [
+    47.375,
+    18.975
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Budapest",
+   "honap": "2027-01",
+   "median": 1176.0,
+   "p25": 913.0,
+   "p75": 1362.0,
+   "klima_atlag": 1904.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -38.2,
+   "p_klima_alatt": 0.94,
+   "elso_nap_median": 977.0,
+   "cella": [
+    47.375,
+    18.975
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Budapest",
+   "honap": "2027-02",
+   "median": 1319.0,
+   "p25": 1049.0,
+   "p75": 1618.0,
+   "klima_atlag": 1882.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -29.9,
+   "p_klima_alatt": 0.84,
+   "elso_nap_median": 977.0,
+   "cella": [
+    47.375,
+    18.975
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Budapest",
+   "honap": "2027-03",
+   "median": 1751.0,
+   "p25": 1349.0,
+   "p75": 2296.0,
+   "klima_atlag": 2421.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -27.7,
+   "p_klima_alatt": 0.82,
+   "elso_nap_median": 977.0,
+   "cella": [
+    47.375,
+    18.975
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Budapest",
+   "honap": "2027-04",
+   "median": 2232.0,
+   "p25": 1799.0,
+   "p75": 2703.0,
+   "klima_atlag": 2801.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -20.3,
+   "p_klima_alatt": 0.78,
+   "elso_nap_median": 977.0,
+   "cella": [
+    47.375,
+    18.975
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Budapest",
+   "honap": "2027-05",
+   "median": 2574.0,
+   "p25": 2161.0,
+   "p75": 2893.0,
+   "klima_atlag": 3120.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -17.5,
+   "p_klima_alatt": 0.8,
+   "elso_nap_median": 977.0,
+   "cella": [
+    47.375,
+    18.975
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Budapest",
+   "honap": "2027-06",
+   "median": 2828.0,
+   "p25": 2418.0,
+   "p75": 3502.0,
+   "klima_atlag": 3417.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -17.3,
+   "p_klima_alatt": 0.69,
+   "elso_nap_median": 977.0,
+   "cella": [
+    47.375,
+    18.975
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Mohács",
+   "honap": "2026-12",
+   "median": 948.0,
+   "p25": 845.0,
+   "p75": 1058.0,
+   "klima_atlag": 1921.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -50.6,
+   "p_klima_alatt": 1.0,
+   "elso_nap_median": 1191.0,
+   "cella": [
+    45.925,
+    18.775
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Mohács",
+   "honap": "2027-01",
+   "median": 1153.0,
+   "p25": 931.0,
+   "p75": 1436.0,
+   "klima_atlag": 2039.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -43.5,
+   "p_klima_alatt": 0.96,
+   "elso_nap_median": 1191.0,
+   "cella": [
+    45.925,
+    18.775
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Mohács",
+   "honap": "2027-02",
+   "median": 1394.0,
+   "p25": 1115.0,
+   "p75": 1692.0,
+   "klima_atlag": 1998.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -30.2,
+   "p_klima_alatt": 0.86,
+   "elso_nap_median": 1191.0,
+   "cella": [
+    45.925,
+    18.775
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Mohács",
+   "honap": "2027-03",
+   "median": 1714.0,
+   "p25": 1417.0,
+   "p75": 2216.0,
+   "klima_atlag": 2497.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -31.4,
+   "p_klima_alatt": 0.82,
+   "elso_nap_median": 1191.0,
+   "cella": [
+    45.925,
+    18.775
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Mohács",
+   "honap": "2027-04",
+   "median": 2285.0,
+   "p25": 1820.0,
+   "p75": 2785.0,
+   "klima_atlag": 2922.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -21.8,
+   "p_klima_alatt": 0.78,
+   "elso_nap_median": 1191.0,
+   "cella": [
+    45.925,
+    18.775
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Mohács",
+   "honap": "2027-05",
+   "median": 2610.0,
+   "p25": 2194.0,
+   "p75": 3002.0,
+   "klima_atlag": 3216.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -18.9,
+   "p_klima_alatt": 0.82,
+   "elso_nap_median": 1191.0,
+   "cella": [
+    45.925,
+    18.775
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Duna",
+   "szelveny": "Mohács",
+   "honap": "2027-06",
+   "median": 2793.0,
+   "p25": 2403.0,
+   "p75": 3454.0,
+   "klima_atlag": 3519.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -20.6,
+   "p_klima_alatt": 0.78,
+   "elso_nap_median": 1191.0,
+   "cella": [
+    45.925,
+    18.775
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szolnok",
+   "honap": "2026-12",
+   "median": 159.0,
+   "p25": 147.0,
+   "p75": 203.0,
+   "klima_atlag": 300.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -47.0,
+   "p_klima_alatt": 0.94,
+   "elso_nap_median": 379.0,
+   "cella": [
+    47.125,
+    20.175
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szolnok",
+   "honap": "2027-01",
+   "median": 209.0,
+   "p25": 116.0,
+   "p75": 428.0,
+   "klima_atlag": 279.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -24.9,
+   "p_klima_alatt": 0.57,
+   "elso_nap_median": 379.0,
+   "cella": [
+    47.125,
+    20.175
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szolnok",
+   "honap": "2027-02",
+   "median": 365.0,
+   "p25": 160.0,
+   "p75": 561.0,
+   "klima_atlag": 342.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 6.9,
+   "p_klima_alatt": 0.47,
+   "elso_nap_median": 379.0,
+   "cella": [
+    47.125,
+    20.175
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szolnok",
+   "honap": "2027-03",
+   "median": 559.0,
+   "p25": 393.0,
+   "p75": 895.0,
+   "klima_atlag": 624.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -10.4,
+   "p_klima_alatt": 0.53,
+   "elso_nap_median": 379.0,
+   "cella": [
+    47.125,
+    20.175
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szolnok",
+   "honap": "2027-04",
+   "median": 987.0,
+   "p25": 752.0,
+   "p75": 1168.0,
+   "klima_atlag": 838.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 17.9,
+   "p_klima_alatt": 0.35,
+   "elso_nap_median": 379.0,
+   "cella": [
+    47.125,
+    20.175
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szolnok",
+   "honap": "2027-05",
+   "median": 769.0,
+   "p25": 565.0,
+   "p75": 1142.0,
+   "klima_atlag": 539.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 42.8,
+   "p_klima_alatt": 0.22,
+   "elso_nap_median": 379.0,
+   "cella": [
+    47.125,
+    20.175
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szolnok",
+   "honap": "2027-06",
+   "median": 673.0,
+   "p25": 429.0,
+   "p75": 951.0,
+   "klima_atlag": 519.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 29.7,
+   "p_klima_alatt": 0.29,
+   "elso_nap_median": 379.0,
+   "cella": [
+    47.125,
+    20.175
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szeged",
+   "honap": "2026-12",
+   "median": 310.0,
+   "p25": 290.0,
+   "p75": 358.0,
+   "klima_atlag": 560.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -44.7,
+   "p_klima_alatt": 1.0,
+   "elso_nap_median": 708.0,
+   "cella": [
+    46.175,
+    20.125
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szeged",
+   "honap": "2027-01",
+   "median": 352.0,
+   "p25": 205.0,
+   "p75": 608.0,
+   "klima_atlag": 542.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -35.1,
+   "p_klima_alatt": 0.69,
+   "elso_nap_median": 708.0,
+   "cella": [
+    46.175,
+    20.125
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szeged",
+   "honap": "2027-02",
+   "median": 512.0,
+   "p25": 287.0,
+   "p75": 774.0,
+   "klima_atlag": 622.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -17.7,
+   "p_klima_alatt": 0.55,
+   "elso_nap_median": 708.0,
+   "cella": [
+    46.175,
+    20.125
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szeged",
+   "honap": "2027-03",
+   "median": 880.0,
+   "p25": 622.0,
+   "p75": 1207.0,
+   "klima_atlag": 1015.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -13.3,
+   "p_klima_alatt": 0.61,
+   "elso_nap_median": 708.0,
+   "cella": [
+    46.175,
+    20.125
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szeged",
+   "honap": "2027-04",
+   "median": 1366.0,
+   "p25": 1037.0,
+   "p75": 1663.0,
+   "klima_atlag": 1381.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -1.1,
+   "p_klima_alatt": 0.53,
+   "elso_nap_median": 708.0,
+   "cella": [
+    46.175,
+    20.125
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szeged",
+   "honap": "2027-05",
+   "median": 1096.0,
+   "p25": 841.0,
+   "p75": 1645.0,
+   "klima_atlag": 1031.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 6.4,
+   "p_klima_alatt": 0.39,
+   "elso_nap_median": 708.0,
+   "cella": [
+    46.175,
+    20.125
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Tisza",
+   "szelveny": "Szeged",
+   "honap": "2027-06",
+   "median": 941.0,
+   "p25": 720.0,
+   "p75": 1361.0,
+   "klima_atlag": 1000.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -6.0,
+   "p_klima_alatt": 0.55,
+   "elso_nap_median": 708.0,
+   "cella": [
+    46.175,
+    20.125
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Dráva",
+   "szelveny": "Barcs",
+   "honap": "2026-12",
+   "median": 200.0,
+   "p25": 194.0,
+   "p75": 213.0,
+   "klima_atlag": 224.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -11.0,
+   "p_klima_alatt": 0.9,
+   "elso_nap_median": 281.0,
+   "cella": [
+    45.925,
+    17.575
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Dráva",
+   "szelveny": "Barcs",
+   "honap": "2027-01",
+   "median": 188.0,
+   "p25": 173.0,
+   "p75": 241.0,
+   "klima_atlag": 165.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 13.9,
+   "p_klima_alatt": 0.14,
+   "elso_nap_median": 281.0,
+   "cella": [
+    45.925,
+    17.575
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Dráva",
+   "szelveny": "Barcs",
+   "honap": "2027-02",
+   "median": 219.0,
+   "p25": 173.0,
+   "p75": 257.0,
+   "klima_atlag": 145.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 51.1,
+   "p_klima_alatt": 0.06,
+   "elso_nap_median": 281.0,
+   "cella": [
+    45.925,
+    17.575
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Dráva",
+   "szelveny": "Barcs",
+   "honap": "2027-03",
+   "median": 268.0,
+   "p25": 218.0,
+   "p75": 336.0,
+   "klima_atlag": 178.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 50.5,
+   "p_klima_alatt": 0.08,
+   "elso_nap_median": 281.0,
+   "cella": [
+    45.925,
+    17.575
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Dráva",
+   "szelveny": "Barcs",
+   "honap": "2027-04",
+   "median": 374.0,
+   "p25": 298.0,
+   "p75": 457.0,
+   "klima_atlag": 278.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 34.2,
+   "p_klima_alatt": 0.18,
+   "elso_nap_median": 281.0,
+   "cella": [
+    45.925,
+    17.575
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Dráva",
+   "szelveny": "Barcs",
+   "honap": "2027-05",
+   "median": 570.0,
+   "p25": 483.0,
+   "p75": 685.0,
+   "klima_atlag": 430.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 32.6,
+   "p_klima_alatt": 0.16,
+   "elso_nap_median": 281.0,
+   "cella": [
+    45.925,
+    17.575
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Dráva",
+   "szelveny": "Barcs",
+   "honap": "2027-06",
+   "median": 672.0,
+   "p25": 545.0,
+   "p75": 882.0,
+   "klima_atlag": 512.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": 31.4,
+   "p_klima_alatt": 0.16,
+   "elso_nap_median": 281.0,
+   "cella": [
+    45.925,
+    17.575
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Hármas-Körös",
+   "szelveny": "Gyoma",
+   "honap": "2026-12",
+   "median": 34.0,
+   "p25": 28.0,
+   "p75": 44.0,
+   "klima_atlag": 108.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -68.5,
+   "p_klima_alatt": 1.0,
+   "elso_nap_median": 87.0,
+   "cella": [
+    46.925,
+    20.725
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Hármas-Körös",
+   "szelveny": "Gyoma",
+   "honap": "2027-01",
+   "median": 52.0,
+   "p25": 32.0,
+   "p75": 92.0,
+   "klima_atlag": 113.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -54.1,
+   "p_klima_alatt": 0.86,
+   "elso_nap_median": 87.0,
+   "cella": [
+    46.925,
+    20.725
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Hármas-Körös",
+   "szelveny": "Gyoma",
+   "honap": "2027-02",
+   "median": 70.0,
+   "p25": 44.0,
+   "p75": 107.0,
+   "klima_atlag": 120.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -41.4,
+   "p_klima_alatt": 0.78,
+   "elso_nap_median": 87.0,
+   "cella": [
+    46.925,
+    20.725
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Hármas-Körös",
+   "szelveny": "Gyoma",
+   "honap": "2027-03",
+   "median": 106.0,
+   "p25": 71.0,
+   "p75": 146.0,
+   "klima_atlag": 152.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -30.2,
+   "p_klima_alatt": 0.82,
+   "elso_nap_median": 87.0,
+   "cella": [
+    46.925,
+    20.725
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Hármas-Körös",
+   "szelveny": "Gyoma",
+   "honap": "2027-04",
+   "median": 110.0,
+   "p25": 90.0,
+   "p75": 169.0,
+   "klima_atlag": 168.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -34.5,
+   "p_klima_alatt": 0.73,
+   "elso_nap_median": 87.0,
+   "cella": [
+    46.925,
+    20.725
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Hármas-Körös",
+   "szelveny": "Gyoma",
+   "honap": "2027-05",
+   "median": 87.0,
+   "p25": 56.0,
+   "p75": 137.0,
+   "klima_atlag": 153.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -43.1,
+   "p_klima_alatt": 0.8,
+   "elso_nap_median": 87.0,
+   "cella": [
+    46.925,
+    20.725
+   ],
+   "forras_id": "F-GLOFAS"
+  },
+  {
+   "folyo": "Hármas-Körös",
+   "szelveny": "Gyoma",
+   "honap": "2027-06",
+   "median": 98.0,
+   "p25": 57.0,
+   "p75": 163.0,
+   "klima_atlag": 146.0,
+   "egyseg": "m³/s",
+   "elteres_szazalek": -33.0,
+   "p_klima_alatt": 0.73,
+   "elso_nap_median": 87.0,
+   "cella": [
+    46.925,
+    20.725
+   ],
+   "forras_id": "F-GLOFAS"
+  }
+ ]
+}
